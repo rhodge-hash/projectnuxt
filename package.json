@@ -1,0 +1,29 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test": "# vitest"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^1.0.3",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^18.0.1",
+    "nuxt": "^3.8.2",
+    "vitest": "^3.2.4",
+    "vue": "^3.3.8",
+    "vue-router": "^4.2.5"
+  },
+  "dependencies": {
+    "@auth/drizzle-adapter": "^1.10.0",
+    "@sidebase/nuxt-auth": "^1.0.2",
+    "better-sqlite3": "^12.2.0",
+    "drizzle-kit": "^0.31.4",
+    "drizzle-orm": "^0.44.5",
+    "next-auth": "^4.21.1"
+  }
+}

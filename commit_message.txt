@@ -1,0 +1,10 @@
+feat: Initial setup of Nuxt.js app with authentication and dashboard
+
+This commit includes:
+- Initial setup of the Nuxt.js application.
+- Integration of `@sidebase/nuxt-auth` for authentication.
+- Resolution of dependency conflicts and module resolution issues.
+- Implementation of sign-in/sign-up functionality.
+- Redirection to a dashboard after successful authentication.
+- Placeholder dashboard page with modules and get started information.
+- Configuration of environment variables for GitHub OAuth.
