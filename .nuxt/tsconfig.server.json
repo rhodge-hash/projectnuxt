@@ -102,7 +102,7 @@
         "../node_modules/nuxt/dist/head/runtime/composables/v3"
       ],
       "next-auth/core": [
-        "../node_modules/next-auth/core/index"
+        "../../gemini-integrated-app/node_modules/next-auth/core/index"
       ],
       "#auth": [
         "../node_modules/@sidebase/nuxt-auth/dist/runtime/server/services"

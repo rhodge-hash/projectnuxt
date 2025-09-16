@@ -1,4 +1,8 @@
 
+
+run fix-deps.sh to install legacy deps
+
+
 ## SDD Flow
 ```
 # Step 1: Create the feature specification
